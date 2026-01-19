@@ -1,0 +1,10 @@
+{
+  "unitId": 83,
+  "unitName": "KWh/hr",
+  "unitType": "TIME",
+  "format": "MM",
+  "plant": {
+    "id": 513,
+    "name": "covacsis_dev"
+  }
+}
